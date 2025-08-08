@@ -2,3 +2,19 @@
 git config --list
 git config --global user.name "user name"
 git config --global user.email "user email"
+
+1)  To create an local git repository
+*  git init  
+2)   To check the files are added into the local repo
+* git status
+3)  To add the file and folders to the local repo
+* git add .
+* git add main.py
+4) Commiting the new features fix, feat 
+git commit -m "message"
+5) To select the branch as main
+* git branch -M main
+6) To add the local repo into cloud remote
+* git remote add "repository link"
+7) To push the code into remote
+* git push -u origin main 
